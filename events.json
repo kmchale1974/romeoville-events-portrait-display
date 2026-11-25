@@ -70,5 +70,29 @@
     "title": "Village Offices Closed - New Year's",
     "start": "2027-01-01T14:00:00.000Z",
     "end": "2027-01-01T22:00:00.000Z"
+  },
+  {
+    "title": "Dive In Movie: Home",
+    "start": "2027-01-08T23:00:00.000Z",
+    "end": "2027-01-09T05:59:00.000Z",
+    "location": "Romeoville Aquatic Center"
+  },
+  {
+    "title": "Enchanted Ball",
+    "start": "2027-02-07T00:00:00.000Z",
+    "end": "2027-02-07T03:00:00.000Z",
+    "location": "Recreation Center"
+  },
+  {
+    "title": "Dive In Movie: The Spongebob Squarepants Movie",
+    "start": "2027-02-12T23:00:00.000Z",
+    "end": "2027-02-13T05:59:00.000Z",
+    "location": "Romeoville Aquatic Center"
+  },
+  {
+    "title": "Bingo Night",
+    "start": "2027-02-20T00:00:00.000Z",
+    "end": "2027-02-20T03:00:00.000Z",
+    "location": "Romeoville Athletic and Event Center"
   }
 ]
