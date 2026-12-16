@@ -60,5 +60,23 @@
     "start": "2027-02-20T00:00:00.000Z",
     "end": "2027-02-20T03:00:00.000Z",
     "location": "Romeoville Athletic and Event Center"
+  },
+  {
+    "title": "Dive In Movie: Cars",
+    "start": "2027-03-05T23:00:00.000Z",
+    "end": "2027-03-06T05:59:00.000Z",
+    "location": "Romeoville Aquatic Center"
+  },
+  {
+    "title": "Aqua Egg Hunt",
+    "start": "2027-03-14T17:00:00.000Z",
+    "end": "2027-03-15T04:59:00.000Z",
+    "location": "Romeoville Aquatic Center"
+  },
+  {
+    "title": "Bark in the Park",
+    "start": "2027-04-11T19:00:00.000Z",
+    "end": "2027-04-12T04:59:00.000Z",
+    "location": "Wiggly Field Dog Park"
   }
 ]
