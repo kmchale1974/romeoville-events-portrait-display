@@ -38,6 +38,11 @@
     "location": "Romeoville Aquatic Center"
   },
   {
+    "title": "Village Offices Closed - Martin Luther King Jr. Day",
+    "start": "2027-01-18T14:00:00.000Z",
+    "end": "2027-01-18T22:00:00.000Z"
+  },
+  {
     "title": "Village Board Meeting",
     "start": "2027-01-21T00:00:00.000Z",
     "end": "2027-01-21T02:00:00.000Z",
@@ -60,6 +65,11 @@
     "start": "2027-02-12T23:00:00.000Z",
     "end": "2027-02-13T05:59:00.000Z",
     "location": "Romeoville Aquatic Center"
+  },
+  {
+    "title": "Village Offices Closed - President's Day",
+    "start": "2027-02-15T14:00:00.000Z",
+    "end": "2027-02-15T22:00:00.000Z"
   },
   {
     "title": "Village Board Meeting",
@@ -98,10 +108,27 @@
     "location": "Village Board Room"
   },
   {
+    "title": "Beach Party Gymnastics Competition",
+    "start": "2027-03-20T00:00:00.000Z",
+    "end": "2027-03-21T00:00:00.000Z",
+    "location": "Recreation Center"
+  },
+  {
+    "title": "Village Offices Closed - Good Friday",
+    "start": "2027-03-26T13:00:00.000Z",
+    "end": "2027-03-26T21:00:00.000Z"
+  },
+  {
     "title": "Village Board Meeting",
     "start": "2027-04-07T23:00:00.000Z",
     "end": "2027-04-08T01:00:00.000Z",
     "location": "Village Board Room"
+  },
+  {
+    "title": "Nerf & Protect",
+    "start": "2027-04-10T00:00:00.000Z",
+    "end": "2027-04-10T00:00:00.000Z",
+    "location": "Recreation Center"
   },
   {
     "title": "Bark in the Park",
@@ -110,10 +137,34 @@
     "location": "Wiggly Field Dog Park"
   },
   {
+    "title": "Red Carpet Dance Competition",
+    "start": "2027-04-18T00:00:00.000Z",
+    "end": "2027-04-18T00:00:00.000Z",
+    "location": "Recreation Center"
+  },
+  {
     "title": "Village Board Meeting",
     "start": "2027-04-21T23:00:00.000Z",
     "end": "2027-04-22T01:00:00.000Z",
     "location": "Village Board Room"
+  },
+  {
+    "title": "Bluebell Festival",
+    "start": "2027-04-24T00:00:00.000Z",
+    "end": "2027-04-24T00:00:00.000Z",
+    "location": "O'Hara Woods and Nature Preserve"
+  },
+  {
+    "title": "Springtide Craft Show",
+    "start": "2027-05-01T14:00:00.000Z",
+    "end": "2027-05-01T20:00:00.000Z",
+    "location": "Recreation Center"
+  },
+  {
+    "title": "Golden Age Club Bunco Night",
+    "start": "2027-05-05T22:00:00.000Z",
+    "end": "2027-05-06T04:59:00.000Z",
+    "location": "Recreation Center"
   },
   {
     "title": "Village Board Meeting",
@@ -122,10 +173,53 @@
     "location": "Village Board Room"
   },
   {
+    "title": "Shred Event",
+    "start": "2027-05-08T00:00:00.000Z",
+    "end": "2027-05-08T00:00:00.000Z"
+  },
+  {
+    "title": "Park Party",
+    "start": "2027-05-11T22:00:00.000Z",
+    "end": "2027-05-12T00:00:00.000Z",
+    "location": "Hampton Park"
+  },
+  {
+    "title": "Bikes & Badges",
+    "start": "2027-05-15T00:00:00.000Z",
+    "end": "2027-05-15T00:00:00.000Z"
+  },
+  {
+    "title": "Farmer's Market",
+    "start": "2027-05-18T00:00:00.000Z",
+    "end": "2027-05-18T00:00:00.000Z"
+  },
+  {
+    "title": "Public Works Open House",
+    "start": "2027-05-18T21:00:00.000Z",
+    "end": "2027-05-19T00:00:00.000Z",
+    "location": "Public Works Department"
+  },
+  {
     "title": "Village Board Meeting",
     "start": "2027-05-19T23:00:00.000Z",
     "end": "2027-05-20T01:00:00.000Z",
     "location": "Village Board Room"
+  },
+  {
+    "title": "Farmer's Market",
+    "start": "2027-05-25T00:00:00.000Z",
+    "end": "2027-05-25T00:00:00.000Z"
+  },
+  {
+    "title": "Village Offices Closed - Memorial Day",
+    "start": "2027-05-31T13:00:00.000Z",
+    "end": "2027-05-31T21:00:00.000Z"
+  },
+  {
+    "title": "Memorial Day Ceremony",
+    "start": "2027-05-31T15:00:00.000Z",
+    "end": "2027-06-01T04:59:00.000Z",
+    "location": "Murphy Park"
   },
   {
     "title": "Village Board Meeting",
@@ -138,6 +232,16 @@
     "start": "2027-06-16T23:00:00.000Z",
     "end": "2027-06-17T01:00:00.000Z",
     "location": "Village Board Room"
+  },
+  {
+    "title": "Village Offices Closed - Juneteenth Day",
+    "start": "2027-06-18T13:00:00.000Z",
+    "end": "2027-06-18T21:00:00.000Z"
+  },
+  {
+    "title": "Village Offices Closed - Independence Day",
+    "start": "2027-07-05T13:00:00.000Z",
+    "end": "2027-07-05T21:00:00.000Z"
   },
   {
     "title": "Village Board Meeting",
@@ -164,6 +268,11 @@
     "location": "Village Board Room"
   },
   {
+    "title": "Village Offices Closed - Labor Day",
+    "start": "2027-09-06T13:00:00.000Z",
+    "end": "2027-09-06T21:00:00.000Z"
+  },
+  {
     "title": "Village Board Meeting",
     "start": "2027-09-15T23:00:00.000Z",
     "end": "2027-09-16T01:00:00.000Z",
@@ -188,10 +297,25 @@
     "location": "Village Board Room"
   },
   {
+    "title": "Village Offices Closed - Veterans Day",
+    "start": "2027-11-11T14:00:00.000Z",
+    "end": "2027-11-11T22:00:00.000Z"
+  },
+  {
     "title": "Village Board Meeting",
     "start": "2027-11-18T00:00:00.000Z",
     "end": "2027-11-18T02:00:00.000Z",
     "location": "Village Board Room"
+  },
+  {
+    "title": "Village Offices Closed - Thanksgiving",
+    "start": "2027-11-25T14:00:00.000Z",
+    "end": "2027-11-25T22:00:00.000Z"
+  },
+  {
+    "title": "Village Offices Closed - Thanksgiving",
+    "start": "2027-11-26T14:00:00.000Z",
+    "end": "2027-11-26T22:00:00.000Z"
   },
   {
     "title": "Village Board Meeting",
@@ -204,5 +328,15 @@
     "start": "2027-12-16T00:00:00.000Z",
     "end": "2027-12-16T02:00:00.000Z",
     "location": "Village Board Room"
+  },
+  {
+    "title": "Village Offices Closed - Christmas",
+    "start": "2027-12-24T14:00:00.000Z",
+    "end": "2027-12-24T22:00:00.000Z"
+  },
+  {
+    "title": "Village Offices Closed - Christmas",
+    "start": "2027-12-25T14:00:00.000Z",
+    "end": "2027-12-25T22:00:00.000Z"
   }
 ]
