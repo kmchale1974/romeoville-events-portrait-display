@@ -212,10 +212,53 @@
     "location": "Murphy Park"
   },
   {
+    "title": "Farmer's Market",
+    "start": "2027-06-01T00:00:00.000Z",
+    "end": "2027-06-01T00:00:00.000Z"
+  },
+  {
     "title": "Village Board Meeting",
     "start": "2027-06-02T23:00:00.000Z",
     "end": "2027-06-03T01:00:00.000Z",
     "location": "Village Board Room"
+  },
+  {
+    "title": "Rockin' the Ville",
+    "start": "2027-06-04T00:00:00.000Z",
+    "end": "2027-06-04T02:00:00.000Z",
+    "location": "Deer Crossing Park"
+  },
+  {
+    "title": "Community Garage Sale",
+    "start": "2027-06-05T13:00:00.000Z",
+    "end": "2027-06-05T21:00:00.000Z"
+  },
+  {
+    "title": "Farmer's Market",
+    "start": "2027-06-08T00:00:00.000Z",
+    "end": "2027-06-08T00:00:00.000Z"
+  },
+  {
+    "title": "Park Party",
+    "start": "2027-06-08T22:00:00.000Z",
+    "end": "2027-06-09T00:00:00.000Z",
+    "location": "Weslake Park"
+  },
+  {
+    "title": "Rockin' the Ville",
+    "start": "2027-06-11T00:00:00.000Z",
+    "end": "2027-06-11T02:00:00.000Z",
+    "location": "Deer Crossing Park"
+  },
+  {
+    "title": "Cops & Bobbers Fishing Derby",
+    "start": "2027-06-12T00:00:00.000Z",
+    "end": "2027-06-12T00:00:00.000Z"
+  },
+  {
+    "title": "Farmer's Market",
+    "start": "2027-06-15T00:00:00.000Z",
+    "end": "2027-06-15T00:00:00.000Z"
   },
   {
     "title": "Village Board Meeting",
@@ -224,9 +267,37 @@
     "location": "Village Board Room"
   },
   {
+    "title": "Rockin' the Ville",
+    "start": "2027-06-18T00:00:00.000Z",
+    "end": "2027-06-18T02:00:00.000Z",
+    "location": "Deer Crossing Park"
+  },
+  {
     "title": "Village Offices Closed - Juneteenth Day",
     "start": "2027-06-18T13:00:00.000Z",
     "end": "2027-06-18T21:00:00.000Z"
+  },
+  {
+    "title": "Farmer's Market",
+    "start": "2027-06-22T00:00:00.000Z",
+    "end": "2027-06-22T00:00:00.000Z"
+  },
+  {
+    "title": "Rockin' the Ville",
+    "start": "2027-06-25T00:00:00.000Z",
+    "end": "2027-06-25T02:00:00.000Z",
+    "location": "Deer Crossing Park"
+  },
+  {
+    "title": "Movie Under the Stars",
+    "start": "2027-06-25T00:00:00.000Z",
+    "end": "2027-06-25T00:00:00.000Z",
+    "location": "Deer Crossing Park"
+  },
+  {
+    "title": "Farmer's Market",
+    "start": "2027-06-29T00:00:00.000Z",
+    "end": "2027-06-29T00:00:00.000Z"
   },
   {
     "title": "Village Offices Closed - Independence Day",
@@ -267,76 +338,5 @@
     "start": "2027-09-15T23:00:00.000Z",
     "end": "2027-09-16T01:00:00.000Z",
     "location": "Village Board Room"
-  },
-  {
-    "title": "Village Board Meeting",
-    "start": "2027-10-06T23:00:00.000Z",
-    "end": "2027-10-07T01:00:00.000Z",
-    "location": "Village Board Room"
-  },
-  {
-    "title": "Village Board Meeting",
-    "start": "2027-10-20T23:00:00.000Z",
-    "end": "2027-10-21T01:00:00.000Z",
-    "location": "Village Board Room"
-  },
-  {
-    "title": "Village Board Meeting",
-    "start": "2027-11-03T23:00:00.000Z",
-    "end": "2027-11-04T01:00:00.000Z",
-    "location": "Village Board Room"
-  },
-  {
-    "title": "Village Offices Closed - Veterans Day",
-    "start": "2027-11-11T14:00:00.000Z",
-    "end": "2027-11-11T22:00:00.000Z"
-  },
-  {
-    "title": "Village Board Meeting",
-    "start": "2027-11-18T00:00:00.000Z",
-    "end": "2027-11-18T02:00:00.000Z",
-    "location": "Village Board Room"
-  },
-  {
-    "title": "Village Offices Closed - Thanksgiving",
-    "start": "2027-11-25T14:00:00.000Z",
-    "end": "2027-11-25T22:00:00.000Z"
-  },
-  {
-    "title": "Village Offices Closed - Thanksgiving",
-    "start": "2027-11-26T14:00:00.000Z",
-    "end": "2027-11-26T22:00:00.000Z"
-  },
-  {
-    "title": "Village Board Meeting",
-    "start": "2027-12-02T00:00:00.000Z",
-    "end": "2027-12-02T02:00:00.000Z",
-    "location": "Village Board Room"
-  },
-  {
-    "title": "Village Board Meeting",
-    "start": "2027-12-16T00:00:00.000Z",
-    "end": "2027-12-16T02:00:00.000Z",
-    "location": "Village Board Room"
-  },
-  {
-    "title": "Village Offices Closed - Christmas",
-    "start": "2027-12-24T14:00:00.000Z",
-    "end": "2027-12-24T22:00:00.000Z"
-  },
-  {
-    "title": "Village Offices Closed - Christmas",
-    "start": "2027-12-25T14:00:00.000Z",
-    "end": "2027-12-25T22:00:00.000Z"
-  },
-  {
-    "title": "Village Offices Closed - New Year's",
-    "start": "2027-12-31T14:00:00.000Z",
-    "end": "2027-12-31T22:00:00.000Z"
-  },
-  {
-    "title": "Village Offices Closed - New Year's",
-    "start": "2028-01-01T14:00:00.000Z",
-    "end": "2028-01-01T22:00:00.000Z"
   }
 ]
